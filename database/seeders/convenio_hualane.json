@@ -1,0 +1,2958 @@
+[
+  [
+    "establecimientos",
+    "hospital",
+    {
+      "codigo": "HUALANE",
+      "nombre": "Hospital de Hualañé"
+    }
+  ],
+  [
+    "convenios",
+    "c",
+    {
+      "establecimiento_id": "@hospital",
+      "codigo": "DESEMPENO-2025-2028",
+      "nombre": "Convenio de desempeño de jefaturas estratégicas",
+      "inicio": "2025-11-01",
+      "fin": "2028-11-01",
+      "estado": "borrador",
+      "fuente": "Convenio firmado, noviembre de 2025. Numeración de página del PDF."
+    }
+  ],
+  [
+    "periodos",
+    "y0",
+    {
+      "convenio_id": "@c",
+      "numero": 1,
+      "evaluacion": "2026-11-01",
+      "estado": "configuracion"
+    }
+  ],
+  [
+    "periodos",
+    "y1",
+    {
+      "convenio_id": "@c",
+      "numero": 2,
+      "evaluacion": "2027-11-01",
+      "estado": "configuracion"
+    }
+  ],
+  [
+    "periodos",
+    "y2",
+    {
+      "convenio_id": "@c",
+      "numero": 3,
+      "evaluacion": "2028-11-01",
+      "estado": "configuracion"
+    }
+  ],
+  [
+    "objetivos",
+    "o1",
+    {
+      "convenio_id": "@c",
+      "numero": 1,
+      "nombre": "Gestión del establecimiento"
+    }
+  ],
+  [
+    "objetivos",
+    "o2",
+    {
+      "convenio_id": "@c",
+      "numero": 2,
+      "nombre": "Cirugía menor"
+    }
+  ],
+  [
+    "objetivos",
+    "o3",
+    {
+      "convenio_id": "@c",
+      "numero": 3,
+      "nombre": "Participación ciudadana y gremial"
+    }
+  ],
+  [
+    "objetivos",
+    "o4",
+    {
+      "convenio_id": "@c",
+      "numero": 4,
+      "nombre": "Continuidad operacional y ausentismo"
+    }
+  ],
+  [
+    "objetivos",
+    "o5",
+    {
+      "convenio_id": "@c",
+      "numero": 5,
+      "nombre": "Abastecimiento y compras"
+    }
+  ],
+  [
+    "objetivos",
+    "o6",
+    {
+      "convenio_id": "@c",
+      "numero": 6,
+      "nombre": "Trabajo seguro y saludable"
+    }
+  ],
+  [
+    "objetivos",
+    "o7",
+    {
+      "convenio_id": "@c",
+      "numero": 7,
+      "nombre": "Cuidados integrales"
+    }
+  ],
+  [
+    "objetivos",
+    "o8",
+    {
+      "convenio_id": "@c",
+      "numero": 8,
+      "nombre": "Programación asistencial y colaboración"
+    }
+  ],
+  [
+    "indicadores",
+    "1.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o1",
+      "codigo": "1.1",
+      "nombre": "Gestión efectiva GES",
+      "padre_id": null,
+      "pagina": 1
+    }
+  ],
+  [
+    "metas",
+    "1.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@1.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "ges",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f1.1-0",
+    {
+      "meta_id": "@1.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.1-0-0",
+    {
+      "corte_id": "@f1.1-0",
+      "codigo": "D1",
+      "nombre": "Reporte SIGGES de la unidad GES",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "1.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@1.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "ges",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f1.1-1",
+    {
+      "meta_id": "@1.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.1-1-0",
+    {
+      "corte_id": "@f1.1-1",
+      "codigo": "D1",
+      "nombre": "Reporte SIGGES de la unidad GES",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "1.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@1.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "ges",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f1.1-2",
+    {
+      "meta_id": "@1.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.1-2-0",
+    {
+      "corte_id": "@f1.1-2",
+      "codigo": "D1",
+      "nombre": "Reporte SIGGES de la unidad GES",
+      "obligatorio": false
+    }
+  ],
+  [
+    "indicadores",
+    "1.2",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o1",
+      "codigo": "1.2",
+      "nombre": "Disminución de lista de espera CNE",
+      "padre_id": null,
+      "pagina": 3
+    }
+  ],
+  [
+    "metas",
+    "1.2-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@1.2",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "lista_espera",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.2-0",
+    {
+      "meta_id": "@1.2-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "1.2-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@1.2",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "lista_espera",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.2-1",
+    {
+      "meta_id": "@1.2-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "1.2-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@1.2",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "lista_espera",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.2-2",
+    {
+      "meta_id": "@1.2-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "1.3",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o1",
+      "codigo": "1.3",
+      "nombre": "Días de estada ajustados",
+      "padre_id": null,
+      "pagina": 4
+    }
+  ],
+  [
+    "metas",
+    "1.3-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@1.3",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "estada",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.3-0",
+    {
+      "meta_id": "@1.3-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-0-0",
+    {
+      "corte_id": "@f1.3-0",
+      "codigo": "D1",
+      "nombre": "Reporte REM20",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-0-1",
+    {
+      "corte_id": "@f1.3-0",
+      "codigo": "D2",
+      "nombre": "Consolidado de egresos sociosanitarios y largas estancias",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-0-2",
+    {
+      "corte_id": "@f1.3-0",
+      "codigo": "D3",
+      "nombre": "Certificado de evaluación",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "1.3-0dias_cama",
+    {
+      "meta_id": "@1.3-0",
+      "codigo": "dias_cama",
+      "nombre": "dias cama",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-0dias_sociales",
+    {
+      "meta_id": "@1.3-0",
+      "codigo": "dias_sociales",
+      "nombre": "dias sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-0egresos",
+    {
+      "meta_id": "@1.3-0",
+      "codigo": "egresos",
+      "nombre": "egresos",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-0egresos_sociales",
+    {
+      "meta_id": "@1.3-0",
+      "codigo": "egresos_sociales",
+      "nombre": "egresos sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "1.3-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@1.3",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "estada",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.3-1",
+    {
+      "meta_id": "@1.3-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-1-0",
+    {
+      "corte_id": "@f1.3-1",
+      "codigo": "D1",
+      "nombre": "Reporte REM20",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-1-1",
+    {
+      "corte_id": "@f1.3-1",
+      "codigo": "D2",
+      "nombre": "Consolidado de egresos sociosanitarios y largas estancias",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-1-2",
+    {
+      "corte_id": "@f1.3-1",
+      "codigo": "D3",
+      "nombre": "Certificado de evaluación",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "1.3-1dias_cama",
+    {
+      "meta_id": "@1.3-1",
+      "codigo": "dias_cama",
+      "nombre": "dias cama",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-1dias_sociales",
+    {
+      "meta_id": "@1.3-1",
+      "codigo": "dias_sociales",
+      "nombre": "dias sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-1egresos",
+    {
+      "meta_id": "@1.3-1",
+      "codigo": "egresos",
+      "nombre": "egresos",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-1egresos_sociales",
+    {
+      "meta_id": "@1.3-1",
+      "codigo": "egresos_sociales",
+      "nombre": "egresos sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "1.3-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@1.3",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "estada",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f1.3-2",
+    {
+      "meta_id": "@1.3-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-2-0",
+    {
+      "corte_id": "@f1.3-2",
+      "codigo": "D1",
+      "nombre": "Reporte REM20",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-2-1",
+    {
+      "corte_id": "@f1.3-2",
+      "codigo": "D2",
+      "nombre": "Consolidado de egresos sociosanitarios y largas estancias",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r1.3-2-2",
+    {
+      "corte_id": "@f1.3-2",
+      "codigo": "D3",
+      "nombre": "Certificado de evaluación",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "1.3-2dias_cama",
+    {
+      "meta_id": "@1.3-2",
+      "codigo": "dias_cama",
+      "nombre": "dias cama",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-2dias_sociales",
+    {
+      "meta_id": "@1.3-2",
+      "codigo": "dias_sociales",
+      "nombre": "dias sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-2egresos",
+    {
+      "meta_id": "@1.3-2",
+      "codigo": "egresos",
+      "nombre": "egresos",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "1.3-2egresos_sociales",
+    {
+      "meta_id": "@1.3-2",
+      "codigo": "egresos_sociales",
+      "nombre": "egresos sociales",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "indicadores",
+    "2.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o2",
+      "codigo": "2.1",
+      "nombre": "Cirugía menor de baja complejidad",
+      "padre_id": null,
+      "pagina": 6
+    }
+  ],
+  [
+    "metas",
+    "2.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@2.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 8.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f2.1-0",
+    {
+      "meta_id": "@2.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "cortes",
+    "pre",
+    {
+      "meta_id": "@2.1-0",
+      "codigo": "mes_6",
+      "minimo": 60,
+      "instrucciones": "Preinforme de producción. Adjuntar plan de acción si no alcanza el mínimo."
+    }
+  ],
+  [
+    "requisitos",
+    "r2.1-0-0",
+    {
+      "corte_id": "@f2.1-0",
+      "codigo": "D1",
+      "nombre": "Respaldo de producción",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "2.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@2.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 8.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f2.1-1",
+    {
+      "meta_id": "@2.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r2.1-1-0",
+    {
+      "corte_id": "@f2.1-1",
+      "codigo": "D1",
+      "nombre": "Respaldo de producción",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "2.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@2.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 8.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f2.1-2",
+    {
+      "meta_id": "@2.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r2.1-2-0",
+    {
+      "corte_id": "@f2.1-2",
+      "codigo": "D1",
+      "nombre": "Respaldo de producción",
+      "obligatorio": false
+    }
+  ],
+  [
+    "indicadores",
+    "3.C",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o3",
+      "codigo": "3.C",
+      "nombre": "Participación ciudadana y gremial",
+      "padre_id": null,
+      "pagina": 8
+    }
+  ],
+  [
+    "metas",
+    "3.C-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@3.C",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.C-0",
+    {
+      "meta_id": "@3.C-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.C-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@3.C",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.C-1",
+    {
+      "meta_id": "@3.C-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.C-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@3.C",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.C-2",
+    {
+      "meta_id": "@3.C-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "3.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o3",
+      "codigo": "3.1",
+      "nombre": "Acciones de participación ciudadana y satisfacción usuaria",
+      "padre_id": "@3.C",
+      "pagina": 8
+    }
+  ],
+  [
+    "metas",
+    "3.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@3.1",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.1-0",
+    {
+      "meta_id": "@3.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@3.1",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.1-1",
+    {
+      "meta_id": "@3.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@3.1",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.1-2",
+    {
+      "meta_id": "@3.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "3.2",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o3",
+      "codigo": "3.2",
+      "nombre": "Plan Trienal de Participación Gremial",
+      "padre_id": "@3.C",
+      "pagina": 9
+    }
+  ],
+  [
+    "metas",
+    "3.2-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@3.2",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.2-0",
+    {
+      "meta_id": "@3.2-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.2-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@3.2",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.2-1",
+    {
+      "meta_id": "@3.2-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "3.2-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@3.2",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 50.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f3.2-2",
+    {
+      "meta_id": "@3.2-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "4.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o4",
+      "codigo": "4.1",
+      "nombre": "Mantenimiento preventivo",
+      "padre_id": null,
+      "pagina": 10
+    }
+  ],
+  [
+    "metas",
+    "4.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@4.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "mantenimiento",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 90,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.1-0",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.1-0A",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "A",
+      "nombre": "A",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-0B",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "B",
+      "nombre": "B",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-0C",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "C",
+      "nombre": "C",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-0D",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "D",
+      "nombre": "D",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-0E",
+    {
+      "meta_id": "@4.1-0",
+      "codigo": "E",
+      "nombre": "E",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "metas",
+    "4.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@4.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "mantenimiento",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 93,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.1-1",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.1-1A",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "A",
+      "nombre": "A",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-1B",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "B",
+      "nombre": "B",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-1C",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "C",
+      "nombre": "C",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-1D",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "D",
+      "nombre": "D",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-1E",
+    {
+      "meta_id": "@4.1-1",
+      "codigo": "E",
+      "nombre": "E",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "metas",
+    "4.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@4.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "mantenimiento",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 95,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.1-2",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.1-2A",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "A",
+      "nombre": "A",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-2B",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "B",
+      "nombre": "B",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-2C",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "C",
+      "nombre": "C",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-2D",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "D",
+      "nombre": "D",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "variables",
+    "4.1-2E",
+    {
+      "meta_id": "@4.1-2",
+      "codigo": "E",
+      "nombre": "E",
+      "unidad": "razón",
+      "coeficiente": 0.2
+    }
+  ],
+  [
+    "indicadores",
+    "4.C",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o4",
+      "codigo": "4.C",
+      "nombre": "Plan e índice de ausentismo",
+      "padre_id": null,
+      "pagina": 11
+    }
+  ],
+  [
+    "metas",
+    "4.C-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@4.C",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.C-0",
+    {
+      "meta_id": "@4.C-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "4.C-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@4.C",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.C-1",
+    {
+      "meta_id": "@4.C-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "4.C-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@4.C",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.C-2",
+    {
+      "meta_id": "@4.C-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "4.2",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o4",
+      "codigo": "4.2",
+      "nombre": "Plan de abordaje del ausentismo",
+      "padre_id": "@4.C",
+      "pagina": 11
+    }
+  ],
+  [
+    "metas",
+    "4.2-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@4.2",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "plan_ponderado",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 70.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.2-0",
+    {
+      "meta_id": "@4.2-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "4.2-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@4.2",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "plan_ponderado",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 70.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.2-1",
+    {
+      "meta_id": "@4.2-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "4.2-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@4.2",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "plan_ponderado",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 70.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.2-2",
+    {
+      "meta_id": "@4.2-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "4.3",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o4",
+      "codigo": "4.3",
+      "nombre": "Índice de ausentismo por LM tipo 1",
+      "padre_id": "@4.C",
+      "pagina": 13
+    }
+  ],
+  [
+    "metas",
+    "4.3-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@4.3",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "diferencia",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 30.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.3-0",
+    {
+      "meta_id": "@4.3-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.3-0actual",
+    {
+      "meta_id": "@4.3-0",
+      "codigo": "actual",
+      "nombre": "actual",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "4.3-0anterior",
+    {
+      "meta_id": "@4.3-0",
+      "codigo": "anterior",
+      "nombre": "anterior",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "4.3-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@4.3",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "diferencia",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 30.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.3-1",
+    {
+      "meta_id": "@4.3-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.3-1actual",
+    {
+      "meta_id": "@4.3-1",
+      "codigo": "actual",
+      "nombre": "actual",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "4.3-1anterior",
+    {
+      "meta_id": "@4.3-1",
+      "codigo": "anterior",
+      "nombre": "anterior",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "4.3-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@4.3",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "diferencia",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 30.0,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f4.3-2",
+    {
+      "meta_id": "@4.3-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "variables",
+    "4.3-2actual",
+    {
+      "meta_id": "@4.3-2",
+      "codigo": "actual",
+      "nombre": "actual",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "4.3-2anterior",
+    {
+      "meta_id": "@4.3-2",
+      "codigo": "anterior",
+      "nombre": "anterior",
+      "unidad": "índice",
+      "coeficiente": null
+    }
+  ],
+  [
+    "indicadores",
+    "5.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o5",
+      "codigo": "5.1",
+      "nombre": "Eficacia del Plan Anual de Compras",
+      "padre_id": null,
+      "pagina": 15
+    }
+  ],
+  [
+    "metas",
+    "5.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@5.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "tramos_pac",
+      "meta": 90,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": {
+        "tramos_minimos": [
+          [
+            90,
+            100
+          ],
+          [
+            67.5,
+            75
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            22.5,
+            25
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f5.1-0",
+    {
+      "meta_id": "@5.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "5.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@5.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "tramos_pac",
+      "meta": 90,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": {
+        "tramos_minimos": [
+          [
+            90,
+            100
+          ],
+          [
+            67.5,
+            75
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            22.5,
+            25
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f5.1-1",
+    {
+      "meta_id": "@5.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "5.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@5.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "tramos_pac",
+      "meta": 90,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": {
+        "tramos_minimos": [
+          [
+            90,
+            100
+          ],
+          [
+            67.5,
+            75
+          ],
+          [
+            45,
+            50
+          ],
+          [
+            22.5,
+            25
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f5.1-2",
+    {
+      "meta_id": "@5.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "6.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o6",
+      "codigo": "6.1",
+      "nombre": "Siniestralidad por incapacidades temporales",
+      "padre_id": null,
+      "pagina": 17
+    }
+  ],
+  [
+    "metas",
+    "6.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@6.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "siniestralidad",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f6.1-0",
+    {
+      "meta_id": "@6.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "6.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@6.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "siniestralidad",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f6.1-1",
+    {
+      "meta_id": "@6.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "6.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@6.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "siniestralidad",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 7.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f6.1-2",
+    {
+      "meta_id": "@6.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "7.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o7",
+      "codigo": "7.1",
+      "nombre": "Personas G3 con cuidados integrales",
+      "padre_id": null,
+      "pagina": 19
+    }
+  ],
+  [
+    "metas",
+    "7.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@7.1",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 90,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "PDF 19 indica 10%, PDF 25 indica 9%. Pesos internos suman 99,8%. Resolver ambos antes del cierre."
+    }
+  ],
+  [
+    "cortes",
+    "f7.1-0",
+    {
+      "meta_id": "@7.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r7.1-0-0",
+    {
+      "corte_id": "@f7.1-0",
+      "codigo": "D1",
+      "nombre": "Certificado del Departamento de APS",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "7.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@7.1",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 90,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "PDF 19 indica 10%, PDF 25 indica 9%. Pesos internos suman 99,8%. Resolver ambos antes del cierre."
+    }
+  ],
+  [
+    "cortes",
+    "f7.1-1",
+    {
+      "meta_id": "@7.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r7.1-1-0",
+    {
+      "corte_id": "@f7.1-1",
+      "codigo": "D1",
+      "nombre": "Certificado del Departamento de APS",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "7.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@7.1",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "compuesto",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": 90,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "PDF 19 indica 10%, PDF 25 indica 9%. Pesos internos suman 99,8%. Resolver ambos antes del cierre."
+    }
+  ],
+  [
+    "cortes",
+    "f7.1-2",
+    {
+      "meta_id": "@7.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r7.1-2-0",
+    {
+      "corte_id": "@f7.1-2",
+      "codigo": "D1",
+      "nombre": "Certificado del Departamento de APS",
+      "obligatorio": false
+    }
+  ],
+  [
+    "indicadores",
+    "7.A",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o7",
+      "codigo": "7.A",
+      "nombre": "Ingreso integral",
+      "padre_id": "@7.1",
+      "pagina": 19
+    }
+  ],
+  [
+    "metas",
+    "7.A-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@7.A",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 40,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 66.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.A-0",
+    {
+      "meta_id": "@7.A-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.A-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@7.A",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 60,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 66.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.A-1",
+    {
+      "meta_id": "@7.A-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.A-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@7.A",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 80,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 66.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.A-2",
+    {
+      "meta_id": "@7.A-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "7.B",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o7",
+      "codigo": "7.B",
+      "nombre": "Control integral",
+      "padre_id": "@7.1",
+      "pagina": 20
+    }
+  ],
+  [
+    "metas",
+    "7.B-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@7.B",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 80,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.B-0",
+    {
+      "meta_id": "@7.B-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.B-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@7.B",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 90,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.B-1",
+    {
+      "meta_id": "@7.B-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.B-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@7.B",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.B-2",
+    {
+      "meta_id": "@7.B-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "7.C",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o7",
+      "codigo": "7.C",
+      "nombre": "Seguimiento a distancia",
+      "padre_id": "@7.1",
+      "pagina": 20
+    }
+  ],
+  [
+    "metas",
+    "7.C-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@7.C",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 60,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.C-0",
+    {
+      "meta_id": "@7.C-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.C-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@7.C",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 80,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.C-1",
+    {
+      "meta_id": "@7.C-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "metas",
+    "7.C-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@7.C",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "razon",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": null,
+      "peso_interno": 16.6,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar."
+    }
+  ],
+  [
+    "cortes",
+    "f7.C-2",
+    {
+      "meta_id": "@7.C-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "indicadores",
+    "8.1",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o8",
+      "codigo": "8.1",
+      "nombre": "Programación asistencial",
+      "padre_id": null,
+      "pagina": 22
+    }
+  ],
+  [
+    "metas",
+    "8.1-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@8.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "programacion",
+      "meta": 95,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f8.1-0",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-0-0",
+    {
+      "corte_id": "@f8.1-0",
+      "codigo": "D1",
+      "nombre": "Matriz de programación operativa",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-0-1",
+    {
+      "corte_id": "@f8.1-0",
+      "codigo": "D2",
+      "nombre": "Ordinario con resultado",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-0-2",
+    {
+      "corte_id": "@f8.1-0",
+      "codigo": "D3",
+      "nombre": "Certificado del Servicio de Salud",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "8.1-0trazadoras_prod",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "trazadoras_prod",
+      "nombre": "trazadoras prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.5
+    }
+  ],
+  [
+    "variables",
+    "8.1-0trazadoras_prog",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "trazadoras_prog",
+      "nombre": "trazadoras prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-0visitas_hd_prod",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "visitas_hd_prod",
+      "nombre": "visitas hd prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-0visitas_hd_prog",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "visitas_hd_prog",
+      "nombre": "visitas hd prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-0egresos_prod",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "egresos_prod",
+      "nombre": "egresos prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-0egresos_prog",
+    {
+      "meta_id": "@8.1-0",
+      "codigo": "egresos_prog",
+      "nombre": "egresos prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "8.1-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@8.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "programacion",
+      "meta": 95,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f8.1-1",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-1-0",
+    {
+      "corte_id": "@f8.1-1",
+      "codigo": "D1",
+      "nombre": "Matriz de programación operativa",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-1-1",
+    {
+      "corte_id": "@f8.1-1",
+      "codigo": "D2",
+      "nombre": "Ordinario con resultado",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-1-2",
+    {
+      "corte_id": "@f8.1-1",
+      "codigo": "D3",
+      "nombre": "Certificado del Servicio de Salud",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "8.1-1trazadoras_prod",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "trazadoras_prod",
+      "nombre": "trazadoras prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.5
+    }
+  ],
+  [
+    "variables",
+    "8.1-1trazadoras_prog",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "trazadoras_prog",
+      "nombre": "trazadoras prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-1visitas_hd_prod",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "visitas_hd_prod",
+      "nombre": "visitas hd prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-1visitas_hd_prog",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "visitas_hd_prog",
+      "nombre": "visitas hd prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-1egresos_prod",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "egresos_prod",
+      "nombre": "egresos prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-1egresos_prog",
+    {
+      "meta_id": "@8.1-1",
+      "codigo": "egresos_prog",
+      "nombre": "egresos prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "metas",
+    "8.1-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@8.1",
+      "desde": null,
+      "hasta": null,
+      "calendario": "ene_dic",
+      "metodo": "programacion",
+      "meta": 95,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 10.0,
+      "peso_interno": null,
+      "parametros": null,
+      "pendiente": "Revisar metodología y requisitos documentales antes de publicar. Confirmar año calendario respecto de la evaluación de noviembre."
+    }
+  ],
+  [
+    "cortes",
+    "f8.1-2",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-2-0",
+    {
+      "corte_id": "@f8.1-2",
+      "codigo": "D1",
+      "nombre": "Matriz de programación operativa",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-2-1",
+    {
+      "corte_id": "@f8.1-2",
+      "codigo": "D2",
+      "nombre": "Ordinario con resultado",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.1-2-2",
+    {
+      "corte_id": "@f8.1-2",
+      "codigo": "D3",
+      "nombre": "Certificado del Servicio de Salud",
+      "obligatorio": false
+    }
+  ],
+  [
+    "variables",
+    "8.1-2trazadoras_prod",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "trazadoras_prod",
+      "nombre": "trazadoras prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.5
+    }
+  ],
+  [
+    "variables",
+    "8.1-2trazadoras_prog",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "trazadoras_prog",
+      "nombre": "trazadoras prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-2visitas_hd_prod",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "visitas_hd_prod",
+      "nombre": "visitas hd prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-2visitas_hd_prog",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "visitas_hd_prog",
+      "nombre": "visitas hd prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "variables",
+    "8.1-2egresos_prod",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "egresos_prod",
+      "nombre": "egresos prod",
+      "unidad": "cantidad",
+      "coeficiente": 0.25
+    }
+  ],
+  [
+    "variables",
+    "8.1-2egresos_prog",
+    {
+      "meta_id": "@8.1-2",
+      "codigo": "egresos_prog",
+      "nombre": "egresos prog",
+      "unidad": "cantidad",
+      "coeficiente": null
+    }
+  ],
+  [
+    "indicadores",
+    "8.2",
+    {
+      "convenio_id": "@c",
+      "objetivo_id": "@o8",
+      "codigo": "8.2",
+      "nombre": "Plan de colaboración municipal",
+      "padre_id": null,
+      "pagina": 23
+    }
+  ],
+  [
+    "metas",
+    "8.2-0",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y0",
+      "indicador_id": "@8.2",
+      "desde": "2025-11-01",
+      "hasta": "2026-10-31",
+      "calendario": "nov_oct",
+      "metodo": "plan_firmado",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": {
+        "min_actividades": 4,
+        "max_actividades": 8
+      },
+      "pendiente": null
+    }
+  ],
+  [
+    "cortes",
+    "f8.2-0",
+    {
+      "meta_id": "@8.2-0",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-0-0",
+    {
+      "corte_id": "@f8.2-0",
+      "codigo": "D1",
+      "nombre": "Plan firmado por hospital y municipalidad",
+      "obligatorio": true
+    }
+  ],
+  [
+    "metas",
+    "8.2-1",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y1",
+      "indicador_id": "@8.2",
+      "desde": "2026-11-01",
+      "hasta": "2027-10-31",
+      "calendario": "nov_oct",
+      "metodo": "actividades",
+      "meta": 80,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": {
+        "min_actividades": 4,
+        "max_actividades": 8
+      },
+      "pendiente": "Confirmar obligatoriedad individual de los cuatro respaldos."
+    }
+  ],
+  [
+    "cortes",
+    "f8.2-1",
+    {
+      "meta_id": "@8.2-1",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-1-0",
+    {
+      "corte_id": "@f8.2-1",
+      "codigo": "D1",
+      "nombre": "Informe de seguimiento",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-1-1",
+    {
+      "corte_id": "@f8.2-1",
+      "codigo": "D2",
+      "nombre": "Acta de coordinación",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-1-2",
+    {
+      "corte_id": "@f8.2-1",
+      "codigo": "D3",
+      "nombre": "Registro de ejecución",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-1-3",
+    {
+      "corte_id": "@f8.2-1",
+      "codigo": "D4",
+      "nombre": "Convenio vigente",
+      "obligatorio": false
+    }
+  ],
+  [
+    "metas",
+    "8.2-2",
+    {
+      "convenio_id": "@c",
+      "periodo_id": "@y2",
+      "indicador_id": "@8.2",
+      "desde": "2027-11-01",
+      "hasta": "2028-10-31",
+      "calendario": "nov_oct",
+      "metodo": "actividades",
+      "meta": 100,
+      "unidad": "%",
+      "umbral": null,
+      "peso_global": 9.0,
+      "peso_interno": null,
+      "parametros": {
+        "min_actividades": 4,
+        "max_actividades": 8
+      },
+      "pendiente": "Confirmar obligatoriedad individual de los cuatro respaldos."
+    }
+  ],
+  [
+    "cortes",
+    "f8.2-2",
+    {
+      "meta_id": "@8.2-2",
+      "codigo": "final"
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-2-0",
+    {
+      "corte_id": "@f8.2-2",
+      "codigo": "D1",
+      "nombre": "Informe de seguimiento",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-2-1",
+    {
+      "corte_id": "@f8.2-2",
+      "codigo": "D2",
+      "nombre": "Acta de coordinación",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-2-2",
+    {
+      "corte_id": "@f8.2-2",
+      "codigo": "D3",
+      "nombre": "Registro de ejecución",
+      "obligatorio": false
+    }
+  ],
+  [
+    "requisitos",
+    "r8.2-2-3",
+    {
+      "corte_id": "@f8.2-2",
+      "codigo": "D4",
+      "nombre": "Convenio vigente",
+      "obligatorio": false
+    }
+  ]
+]
